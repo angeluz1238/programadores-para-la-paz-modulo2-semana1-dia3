@@ -13,6 +13,11 @@
       "titulo": "Aviso de reunión comunitaria",
       "mensaje": "La próxima reunión será informada por los canales oficiales de la comunidad.",
       "categoria": "participacion"
-    }
+    },
+  {
+    "titulo": "Compartir con amor",
+    "mensaje": "Antes de reenviar información, pensemos si ayuda, informa o aporta algo positivo a los demás.",
+    "categoria": "prevencion-desinformacion"
+  }
   ]
   

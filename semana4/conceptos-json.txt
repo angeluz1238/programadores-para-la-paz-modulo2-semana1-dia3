@@ -1,47 +1,51 @@
 Conceptos básicos de JSON – Módulo 2 Semana 1 Día 3
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Angeuz Millan Alvarez
+Fecha:14 mayo 2026
+Nombre de la rama:Angeluz_Millan
 
 Responde con tus propias palabras.
 
 1. ¿Qué es JSON?
 
-Respuesta:
+Respuesta: Es una forma de guardar información bien organizada para que los programas la entiendan fácil.
 
 2. ¿Para qué sirve un archivo .json?
 
-Respuesta:
+Respuesta:Sirve para guardar datos como mensajes, usuarios o avisos dentro de una página o aplicación.
 
 3. ¿Qué tipo de información comunitaria puede organizarse en JSON?
 
-Respuesta:
+Respuesta:Avisos, reuniones, mensajes, propuestas, horarios y cosas importantes de la comunidad.
 
 4. ¿Qué es una clave dentro de JSON?
 
-Respuesta:
+Respuesta:Es el nombre que identifica un dato dentro de un objeto JSON. Ejemplo
+En "titulo": "Reunión comunitaria", la palabra “titulo” es la clave y reunion es el valor.
 
 5. ¿Qué es un valor dentro de JSON?
 
-Respuesta:
+Respuesta:Es la información asociada a una clave, como texto, números o listas.
 
 6. ¿Qué diferencia hay entre texto simple y datos organizados en JSON?
 
-Respuesta:
+Respuesta:La diferencia es que el texto simple solo tiene la información escrita así nomás, 
+mientras que JSON acomoda la información por partes para que los programas la entiendan más fácil.
 
 7. ¿Qué hace JSON.parse?
 
-Respuesta:
+Respuesta:Convierte un texto JSON en datos que JavaScript puede entender.
 
 8. ¿Qué hace fs.readFileSync en esta práctica?
 
-Respuesta:
+Respuesta: leer archivo data/avisos.json
 
 9. ¿Qué hace respuesta.json() en el cliente?
 
-Respuesta:
+Respuesta:para convertir la respuesta que manda el servidor en datos que JavaScript pueda entender y usar dentro de la página web. 
+Por ejemplo, si el servidor envía una lista de avisos en formato JSON, este método los transforma para poder mostrarlos en pantalla o trabajar con ellos en el código.
 
 10. ¿Cómo ayuda JSON a organizar una plataforma comunitaria?
 
-Respuesta:
+Respuesta:Ayuda a guardar y compartir información de manera ordenada,
+ facilitando la comunicación y la gestión de datos en la comunidad.

@@ -1,28 +1,31 @@
 Análisis de JSON y comunicación comunitaria – Módulo 2 Semana 1 Día 3
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante:Angeluz Millan Alvarez
+Fecha:14 mayo 2026
+Nombre de la rama:Angeluz_Millan
 
 Revisa los archivos data/avisos.json y data/campanias.json.
 
 1. ¿Los avisos tienen mensajes claros?
 
-Respuesta:
+Respuesta: si , dan el paso a paso , de que acciones llevar acabo, referene a el aviso.
 
 2. ¿Qué aviso ayuda más a prevenir desinformación?
 
-Respuesta:
+Respuesta: verificacion antes de compartir
 
 3. ¿Qué campaña se relaciona más con cultura de paz?
 
-Respuesta:
+Respuesta: las 3 campañas se relacionan. para tener una buena cultura de paz,
+se requiere respeto , informacion clara , verificar lo que se va compartir , 
 
 4. ¿Qué campo agregarías para mejorar la trazabilidad de los avisos?
 Ejemplos: fecha, fuente, responsable, canal, estado.
 
-Respuesta:
+Respuesta: agregaria el campo fecha para saber cuándo fue publicado el aviso y mantener mejor organizada la información. 
+campo fuente para saber si es confiable la informacion, canal por el cual se quiere trasmitir el aviso,etc.
 
 5. Escribe un nuevo aviso comunitario que podría agregarse al JSON:
 
-Respuesta:
+Respuesta: “Compartir con amor”
+Antes de reenviar información, pensemos si ayuda, informa o aporta algo positivo a los demás.
