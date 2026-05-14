@@ -2,7 +2,7 @@ Conceptos básicos de JSON – Módulo 2 Semana 1 Día 3
 
 Nombre del estudiante: Angeuz Millan Alvarez
 Fecha:14 mayo 2026
-Nombre de la rama:Angeluz_Millan
+Nombre de la rama:Ange_Millan
 
 Responde con tus propias palabras.
 
